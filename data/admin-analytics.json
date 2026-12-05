@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "brand": "Wong",
+    "country": "PE",
+    "currency": "PEN",
+    "demoNote": "Datos de demostración para Wong Perú · no consolidan cifras regionales de Cencosud."
+  },
+  "filterOptions": {
+    "stores": ["Wong Miraflores", "Wong San Isidro", "Wong Surco"],
+    "categories": ["Frutas y verduras", "Lácteos", "Panadería", "Carnes", "Abarrotes", "Bebidas"],
+    "statuses": ["todos", "riesgo_alto", "pendiente_validacion", "destino_confirmado"]
+  },
+  "kpis": [
+    { "id": "surplus_risk", "label": "Riesgo de excedente", "value": "18", "unit": "productos", "detail": "Ventana ≤ 5 días y baja rotación", "accent": "warning" },
+    { "id": "kg_recovered", "label": "Kg aprovechados", "value": "412", "unit": "kg", "detail": "Mes actual · demo tienda", "accent": "green" },
+    { "id": "kg_donated", "label": "Kg donados entregados", "value": "128", "unit": "kg", "detail": "Con recepción confirmada", "accent": "green" },
+    { "id": "donations_pending", "label": "Donaciones pendientes", "value": "4", "unit": "lotes", "detail": "Sin recepción confirmada", "accent": "wine" },
+    { "id": "discount_sold", "label": "Vendidos con descuento", "value": "76", "unit": "lotes", "detail": "Consume Consciente", "accent": "red" },
+    { "id": "lots_confirmed", "label": "Lotes con destino confirmado", "value": "84", "unit": "%", "detail": "Trazabilidad completa", "accent": "neutral" }
+  ],
+  "charts": {
+    "destinationDistribution": [
+      { "id": "discount", "label": "Venta con descuento", "value": 186 },
+      { "id": "donation", "label": "Donación", "value": 128 },
+      { "id": "organic", "label": "Valorización orgánica", "value": 42 }
+    ],
+    "monthlyRecovery": {
+      "labels": ["Oct", "Nov", "Dic", "Ene", "Feb", "Mar"],
+      "series": [
+        { "name": "Kg identificados", "color": "#94a3b8", "values": [305, 362, 328, 411, 379, 418] },
+        { "name": "Kg vendidos descuento", "color": "#d52b1e", "values": [98, 155, 122, 178, 149, 186] },
+        { "name": "Kg donados", "color": "#059669", "values": [72, 96, 88, 112, 95, 128] },
+        { "name": "Kg valorizados", "color": "#d97706", "values": [18, 31, 24, 35, 29, 42] }
+      ]
+    },
+    "expiryRisk": [
+      { "label": "Próximos a vencer (72h)", "value": 11 },
+      { "label": "Riesgo de excedente", "value": 18 },
+      { "label": "Baja rotación", "value": 9 }
+    ],
+    "donationsByOrg": [
+      { "label": "Banco de Alimentos Perú", "value": 82 },
+      { "label": "Cáritas Lima", "value": 46 }
+    ],
+    "demandVsSales": {
+      "labels": ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"],
+      "demand": [40, 52, 43, 56, 61, 68, 46],
+      "sales": [36, 47, 39, 51, 58, 64, 42]
+    }
+  },
+  "expiringSoon": [
+    { "product": "Yogur natural", "stock": 42, "expiresIn": "1 día", "store": "Wong Miraflores" },
+    { "product": "Pan integral", "stock": 28, "expiresIn": "2 días", "store": "Wong Miraflores" },
+    { "product": "Ensalada mix lista", "stock": 9, "expiresIn": "1 día", "store": "Wong San Isidro" },
+    { "product": "Sándwich de jamón", "stock": 18, "expiresIn": "1 día", "store": "Wong Miraflores" }
+  ]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Inicio</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <section class="donation-promo" aria-labelledby="donationPromoTitle">
+      <div class="donation-promo__copy">
+        <p class="donation-promo__eyebrow">Cencosud Circular Stock</p>
+        <h2 id="donationPromoTitle">Menos desperdicio, más alimentos para quienes más lo necesitan</h2>
+        <p id="donationPromoText" class="donation-promo__text">Compra productos elegibles: si no se venden a tiempo, los redirigimos a comedores solidarios.</p>
+        <a href="proposito.html#donacion" class="btn btn--primary" id="donationPromoCta">Conocer elegibles donación</a>
+      </div>
+      <div class="donation-promo__carousel">
+        <div class="slider slider--donation" id="donationPromoCarousel">
+          <div class="slider__chrome">
+            <button type="button" class="carousel-btn slider__arrow" data-slider-prev aria-label="Producto anterior"></button>
+            <div class="slider__viewport slider__viewport--donation">
+              <div class="slider__track" id="donationPromoTrack"></div>
+            </div>
+            <button type="button" class="carousel-btn slider__arrow" data-slider-next aria-label="Producto siguiente"></button>
+          </div>
+          <div class="slider__dots" role="tablist" aria-label="Productos elegibles donación"></div>
+        </div>
+      </div>
+    </section>
+    <section class="carousel-section hero-carousel-section" aria-labelledby="heroCarouselTitle">
+      <div class="section-head">
+        <h3 id="heroCarouselTitle">Tus favoritos Wong</h3>
+        <span class="section-head__meta">Avanza solo o usa los puntos · calidad Wong</span>
+      </div>
+      <div class="slider slider--hero" id="heroCarousel">
+        <div class="slider__chrome">
+          <button type="button" class="carousel-btn slider__arrow" data-slider-prev aria-label="Anterior"></button>
+          <div class="slider__viewport slider__viewport--hero">
+            <div class="slider__track hero-carousel__track" id="heroCarouselTrack"></div>
+          </div>
+          <button type="button" class="carousel-btn slider__arrow" data-slider-next aria-label="Siguiente"></button>
+        </div>
+        <div class="slider__dots" role="tablist" aria-label="Ofertas Wong"></div>
+      </div>
+    </section>
+    <section class="carousel-section" aria-labelledby="carouselTitle">
+      <div class="section-head">
+        <h3 id="carouselTitle">Selección destacada</h3>
+        <span class="section-head__meta">Incluye ítems elegibles para donación</span>
+      </div>
+      <div class="product-carousel product-carousel--contained" id="productCarousel">
+        <button type="button" class="carousel-btn" data-carousel-prev aria-label="Anterior"></button>
+        <div class="product-carousel__viewport">
+          <div class="product-carousel__track" id="carouselTrack"></div>
+        </div>
+        <button type="button" class="carousel-btn carousel-btn--next" data-carousel-next aria-label="Siguiente"></button>
+      </div>
+    </section>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/inicio.js"></script>
+</body>
+</html>

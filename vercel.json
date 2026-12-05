@@ -1,0 +1,80 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "trailingSlash": false,
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/client",
+      "destination": "/inicio.html",
+      "permanent": false
+    },
+    {
+      "source": "/client.html",
+      "destination": "/inicio.html",
+      "permanent": false
+    },
+    {
+      "source": "/catalogo",
+      "destination": "/categorias.html",
+      "permanent": false
+    },
+    {
+      "source": "/catalogo.html",
+      "destination": "/categorias.html",
+      "permanent": false
+    },
+    {
+      "source": "/donaciones",
+      "destination": "/proposito.html#donacion",
+      "permanent": false
+    },
+    {
+      "source": "/impacto",
+      "destination": "/proposito.html#impacto",
+      "permanent": false
+    },
+    {
+      "source": "/aprovechamiento",
+      "destination": "/proposito.html#consume-consciente",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(js|mjs)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(css)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

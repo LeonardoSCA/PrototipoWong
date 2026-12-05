@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Impacto y donación</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <header class="purpose-page-head">
+      <h1>Impacto y donación</h1>
+    </header>
+
+    <nav class="purpose-tabs" aria-label="Secciones" id="purposeTabs">
+      <a href="#mi-impacto" class="purpose-tabs__link is-active" data-purpose-tab>Mi impacto</a>
+      <a href="#consume-consciente" class="purpose-tabs__link" data-purpose-tab>Consume Consciente</a>
+      <a href="#donacion" class="purpose-tabs__link" data-purpose-tab>Donación</a>
+      <a href="#aliados" class="purpose-tabs__link" data-purpose-tab>Organizaciones aliadas</a>
+    </nav>
+
+    <section class="purpose-section" id="mi-impacto" aria-labelledby="impactTitle">
+      <div class="section-head">
+        <h2 id="impactTitle">Mi impacto</h2>
+      </div>
+      <div class="impact-charts">
+        <section class="card impact-chart-card">
+          <h3 class="purpose-panel__title">Ahorro por pedido</h3>
+          <div id="chartImpactSavings"></div>
+        </section>
+        <section class="card impact-chart-card">
+          <h3 class="purpose-panel__title">Tu mix de impacto</h3>
+          <div id="chartImpactMix"></div>
+        </section>
+      </div>
+      <div class="donation-impact donation-impact--extended" id="impactStats"></div>
+      <div id="impactAdminPanel" class="impact-admin-panel card" hidden></div>
+      <div class="card purpose-panel">
+        <h3 class="purpose-panel__title">Historial de compras con impacto</h3>
+        <div id="impactHistory"></div>
+      </div>
+    </section>
+
+    <section class="purpose-diff card" id="proposito-diff" aria-labelledby="diffTitle">
+      <h2 class="purpose-diff__title" id="diffTitle">¿Donación o Consume Consciente?</h2>
+      <div class="purpose-diff__grid">
+        <article>
+          <h3>Consume Consciente</h3>
+          <p>Productos con <strong>descuento de aprovechamiento</strong> (cerca de vencer o excedente en tienda). Tú compras hoy con precio reducido y evitas que se desperdicie.</p>
+        </article>
+        <article>
+          <h3>Donación elegible</h3>
+          <p>Productos con <strong>sello de donación</strong>: si no se venden a tiempo, Wong los redirige a comedores solidarios según protocolos de calidad.</p>
+        </article>
+        <article class="purpose-diff__note">
+          <p>No es lo mismo: puedes comprar un yogur en oferta (Consume Consciente) sin que sea elegible para donación, o comprar uno elegible y además activar donación en el carrito.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside class="purpose-legend card" aria-labelledby="purposeLegendTitle">
+      <h2 class="purpose-legend__title" id="purposeLegendTitle">Iconos en el catálogo</h2>
+      <ul class="purpose-legend__list">
+        <li class="purpose-legend__item">
+          <span class="donation-mark donation-mark--legend" tabindex="-1" aria-hidden="true">
+            <span class="donation-mark__icon" id="purposeLegendGift"></span>
+          </span>
+          <div>
+            <strong>Elegible para donación</strong>
+            <p>Si no se vende a tiempo, Wong puede redirigir el producto a comedores solidarios. Pasa el cursor sobre el ícono en cualquier tarjeta para ver el detalle.</p>
+          </div>
+        </li>
+        <li class="purpose-legend__item">
+          <span class="badge badge--red purpose-legend__badge-demo">−20% Consume Consciente</span>
+          <div>
+            <strong>Descuento de aprovechamiento</strong>
+            <p>Precio rebajado por proximidad de vencimiento o excedente en tienda. Ayuda a reducir desperdicio comprando hoy.</p>
+          </div>
+        </li>
+      </ul>
+    </aside>
+
+    <section class="purpose-section" id="consume-consciente" aria-labelledby="consciousTitle">
+      <div class="section-head">
+        <h2 id="consciousTitle">Consume Consciente</h2>
+        <span class="section-head__meta" id="consciousIntro"></span>
+      </div>
+      <div id="consciousGrid" class="product-grid"></div>
+    </section>
+
+    <section class="purpose-section" id="donacion" aria-labelledby="donationTitle">
+      <div class="section-head">
+        <h2 id="donationTitle">Catálogo elegibles para donación</h2>
+        <span class="section-head__meta" id="donationPageMeta"></span>
+      </div>
+      <div class="donation-impact donation-impact--inline" id="donationKpis"></div>
+      <section class="donation-steps card">
+        <h3 class="donation-steps__title">¿Cómo funciona?</h3>
+        <ol class="donation-steps__list">
+          <li><strong>Compras</strong> productos con sello de donación en Wong.</li>
+          <li><strong>Priorizamos</strong> venta con descuento o redistribución entre tiendas.</li>
+          <li><strong>Si vence la ventana</strong>, el alimento apto va a comedores solidarios aliados.</li>
+        </ol>
+      </section>
+      <div id="donationGrid" class="product-grid"></div>
+      <nav class="catalog-pagination" id="donationPagination" aria-label="Paginación donaciones" hidden></nav>
+      <p class="catalog-legend"><span class="donation-mark__icon donation-mark__icon--inline" id="legendDonationIcon"></span> Ícono de regalo: elegible para donación si no se vende a tiempo</p>
+    </section>
+
+    <section class="purpose-section" id="aliados" aria-labelledby="alliesTitle">
+      <div class="section-head">
+        <h2 id="alliesTitle">Organizaciones aliadas</h2>
+        <span class="section-head__meta">Quiénes reciben apoyo en el circuito solidario Wong · Cencosud</span>
+      </div>
+      <div class="ally-grid" id="allyGrid"></div>
+    </section>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/proposito.js"></script>
+</body>
+</html>

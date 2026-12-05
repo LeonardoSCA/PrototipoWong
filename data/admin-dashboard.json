@@ -1,0 +1,60 @@
+{
+  "kpis": [
+    {
+      "id": "prediction",
+      "label": "Predicción IA",
+      "value": "Quiebre de stock en 2 días",
+      "detail": "Leche entera — alta demanda en Wong Miraflores",
+      "accent": "red"
+    },
+    {
+      "id": "surplus",
+      "label": "Alertas de excedentes",
+      "value": "3 alertas",
+      "detail": "Productos con vencimiento en menos de 3 días",
+      "accent": "wine"
+    },
+    {
+      "id": "donation",
+      "label": "Métricas de sostenibilidad",
+      "value": "128 kg donados",
+      "detail": "Acumulado del mes · comedores solidarios",
+      "accent": "green"
+    }
+  ],
+  "expiringSoon": [
+    { "product": "Yogur natural", "stock": 42, "expiresIn": "1 día" },
+    { "product": "Pan integral", "stock": 28, "expiresIn": "2 días" },
+    { "product": "Manzanas 1 kg", "stock": 56, "expiresIn": "3 días" }
+  ],
+  "excedentes": [
+    {
+      "product": "Yogur natural",
+      "stock": 42,
+      "expiry": "1 día",
+      "aiRecommendation": "Donar",
+      "actions": ["Aplicar Descuento", "Redistribuir", "Donar"]
+    },
+    {
+      "product": "Pan integral",
+      "stock": 28,
+      "expiry": "2 días",
+      "aiRecommendation": "Descontar",
+      "actions": ["Aplicar Descuento", "Redistribuir", "Donar"]
+    },
+    {
+      "product": "Manzanas 1 kg",
+      "stock": 56,
+      "expiry": "3 días",
+      "aiRecommendation": "Redistribuir",
+      "actions": ["Aplicar Descuento", "Redistribuir", "Donar"]
+    },
+    {
+      "product": "Leche entera",
+      "stock": 31,
+      "expiry": "5 días",
+      "aiRecommendation": "Donar",
+      "actions": ["Aplicar Descuento", "Redistribuir", "Donar"]
+    }
+  ]
+}

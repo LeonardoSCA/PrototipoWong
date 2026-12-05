@@ -1,0 +1,45 @@
+{
+  "disclaimer": "Alianzas publicadas por Cencosud/Wong para fines de coordinación en el prototipo. No implica integración técnica automática ni datos de contacto verificados en tiempo real.",
+  "organizations": [
+    {
+      "id": "bap",
+      "name": "Banco de Alimentos Perú",
+      "type": "ONG · Seguridad alimentaria",
+      "scope": "Lima Metropolitana y principales ciudades",
+      "description": "Organización referente en recuperación de alimentos aptos para consumo humano en Perú. En el marco de iniciativas Cencosud, Wong coordina entregas bajo protocolos de calidad.",
+      "acceptedCategories": ["Lácteos", "Panadería", "Frutas y verduras", "Abarrotes", "Conservas"],
+      "coordinationStatus": "Activa · coordinación manual",
+      "donationHistoryKg": 82,
+      "logoText": "BAP",
+      "imageUrl": "https://bancodealimentosperu.org/assets/images/img_nuestra_comunidad.png",
+      "publicLinkLabel": "Receptor habitual de lotes aptos coordinados por el equipo Wong en Lima.",
+      "websiteUrl": "https://bancodealimentosperu.org/",
+      "websiteLabel": "bancodealimentosperu.org",
+      "adminContact": "coordinacion.bap@demo.wong.pe",
+      "protocolRef": "BAP-WONG-CH-2025",
+      "avgLeadTimeDays": 2,
+      "lastPickupDate": "2026-02-28",
+      "activeStoreAgreements": 3
+    },
+    {
+      "id": "caritas",
+      "name": "Cáritas Lima",
+      "type": "Organización social",
+      "scope": "Lima · comedores y ollas comunes",
+      "description": "Red social vinculada a programas de rescate de alimentos. Las entregas desde Wong se programan caso a caso por el administrador.",
+      "acceptedCategories": ["Panadería", "Lácteos", "Frutas y verduras", "Comidas preparadas"],
+      "coordinationStatus": "Activa · coordinación manual",
+      "donationHistoryKg": 46,
+      "logoText": "CL",
+      "imageUrl": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=640&q=80&auto=format&fit=crop",
+      "publicLinkLabel": "Comedores y ollas comunes en Lima enlazados al rescate de alimentos del programa.",
+      "websiteUrl": "https://www.caritas.org.pe/",
+      "websiteLabel": "caritas.org.pe",
+      "adminContact": "rescate-alimentos@demo.wong.pe",
+      "protocolRef": "CL-WONG-LIM-2024",
+      "avgLeadTimeDays": 3,
+      "lastPickupDate": "2026-03-02",
+      "activeStoreAgreements": 2
+    }
+  ]
+}

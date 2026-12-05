@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Circular Stock — Ingreso</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+  <link rel="stylesheet" href="css/pages-auth.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-page">
+    <div class="auth-shell">
+      <p class="auth-top-label">Cencosud Circular Stock</p>
+      <article class="card auth-card">
+        <header class="auth-card__head">
+          <span class="logo">Wong</span>
+          <p>Economía circular y stock inteligente</p>
+        </header>
+        <div class="auth-card__body">
+          <h1 class="auth-title">Iniciar sesión</h1>
+          <p id="authError" class="auth-error" role="alert"></p>
+          <form id="loginForm" class="auth-form" novalidate>
+            <div class="field field--spaced">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" required placeholder="nombre@wong.pe" autocomplete="email" />
+            </div>
+            <div class="field field--spaced">
+              <label for="password">Contraseña</label>
+              <div class="password-wrap">
+                <input type="password" id="password" name="password" required placeholder="••••••" autocomplete="current-password" />
+                <button type="button" class="password-toggle" id="passwordToggle" aria-label="Mostrar contraseña" aria-pressed="false">
+                  <span class="password-toggle__show" aria-hidden="true">👁</span>
+                </button>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block auth-submit">Ingresar</button>
+          </form>
+          <p class="demo-access" id="demoAccess">
+            Acceso demo:
+            <button type="button" class="demo-text-btn" data-copy="cliente@wong.pe" data-copy-kind="client-email">cliente@wong.pe</button>,
+            <button type="button" class="demo-text-btn" data-copy="admin@cencosud.com" data-copy-kind="admin-email">admin@cencosud.com</button>
+            · clave
+            <button type="button" class="demo-text-btn" data-copy="123" data-copy-kind="password">123</button>
+          </p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <script type="module" src="js/pages/auth.js"></script>
+</body>
+</html>

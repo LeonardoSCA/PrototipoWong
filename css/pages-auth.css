@@ -1,0 +1,156 @@
+.auth-body {
+  background: #f3f3f3;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 55%, #fef9f9 100%);
+  position: relative;
+}
+
+.auth-shell {
+  width: 100%;
+  max-width: 440px;
+  position: relative;
+  z-index: 1;
+}
+
+.auth-top-label {
+  text-align: center;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--wong-muted);
+  margin-bottom: 0.85rem;
+}
+
+.auth-card {
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 24px 60px rgba(40, 8, 6, 0.35);
+}
+
+.auth-card__head {
+  background: linear-gradient(180deg, #fff 0%, #fff6f6 100%);
+  color: var(--wong-ink);
+  padding: 2rem 1.5rem 1.5rem;
+  text-align: center;
+  border-bottom: 3px solid var(--wong-red);
+}
+
+.auth-card__head .logo {
+  color: var(--wong-red);
+  font-size: 2.5rem;
+}
+
+.auth-card__head p {
+  margin-top: 0.35rem;
+  font-size: 0.875rem;
+  color: var(--wong-muted);
+}
+
+.auth-card__body {
+  padding: 1.5rem;
+  background: #fff;
+}
+
+.auth-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.auth-section-title {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--wong-red);
+  margin-bottom: 0.5rem;
+}
+
+.field--spaced {
+  margin-bottom: 1rem;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap input {
+  padding-right: 2.75rem;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 0.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.25rem;
+  height: 2.25rem;
+  border: none;
+  background: var(--wong-red-soft);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle:hover {
+  background: #f9d4d1;
+}
+
+.auth-submit {
+  margin-top: 0.25rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.auth-divider {
+  height: 1px;
+  background: var(--wong-border);
+  margin: 1.5rem 0;
+}
+
+.auth-error {
+  color: var(--wong-red);
+  font-size: 0.8125rem;
+  margin-bottom: 0.75rem;
+  display: none;
+}
+
+.auth-error.is-visible {
+  display: block;
+}
+
+.demo-access {
+  margin-top: 1.25rem;
+  font-size: 0.75rem;
+  color: var(--wong-muted);
+  line-height: 1.6;
+  text-align: center;
+}
+
+.demo-text-btn {
+  font: inherit;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline;
+}
+
+.demo-text-btn:hover {
+  color: var(--wong-ink);
+}

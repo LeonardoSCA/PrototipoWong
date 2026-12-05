@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Mi perfil</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main page-main--narrow">
+    <section class="card profile-card">
+      <h1 class="profile-card__title">Mi perfil</h1>
+      <dl class="profile-dl">
+        <div><dt>Nombre</dt><dd id="profileName">—</dd></div>
+        <div><dt>Correo</dt><dd id="profileEmail">—</dd></div>
+        <div><dt>Rol</dt><dd id="profileRole">—</dd></div>
+        <div><dt>Tu impacto (demo)</dt><dd id="profileImpactSummary">—</dd></div>
+      </dl>
+      <div class="profile-actions">
+        <a href="proposito.html#mi-impacto" class="btn btn--primary">Impacto y donación · Mi impacto</a>
+        <a href="proposito.html#consume-consciente" class="btn btn--secondary">Consume Consciente y donación</a>
+        <a href="inicio.html" class="btn btn--secondary">Volver al inicio</a>
+        <a href="index.html?logout=1" class="btn btn--primary">Cerrar sesión</a>
+      </div>
+    </section>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/perfil.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "brand": {
+    "name": "Wong",
+    "program": "Cencosud Circular Stock",
+    "red": "#D52B1E",
+    "redHover": "#B81F14",
+    "redSoft": "#FDF2F2",
+    "pinkBar": "#F9E8EC",
+    "ink": "#1A1A1A",
+    "muted": "#6B7280",
+    "border": "#E5E7EB"
+  },
+  "auth": {
+    "client": {
+      "email": "cliente@wong.pe",
+      "password": "123",
+      "redirect": "inicio.html",
+      "displayName": "Andrea García"
+    },
+    "admin": {
+      "email": "admin@cencosud.com",
+      "password": "123",
+      "redirect": "admin.html"
+    }
+  },
+  "delivery": {
+    "zone": "Miraflores",
+    "address": "Av. Larco 850"
+  },
+  "commerce": {
+    "currency": "S/",
+    "reservationMinutes": 10,
+    "shippingCost": 9.9,
+    "lowStockThreshold": 15
+  }
+}

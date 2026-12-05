@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Checkout</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <h1 style="font-size:1.5rem;font-weight:700;margin-bottom:1.25rem">Checkout</h1>
+    <div id="reserveTrustSlot"></div>
+    <div class="checkout-layout">
+      <form id="checkoutForm" class="checkout-form card" style="padding:1.25rem">
+        <h2 style="font-size:1rem;margin-bottom:1rem">Completa tu pago</h2>
+        <p style="font-size:0.8125rem;color:var(--wong-muted);margin-bottom:1rem">Tarjeta de crédito o débito</p>
+        <div class="field">
+          <label for="holder">Nombre del titular</label>
+          <input id="holder" required value="Andrea García" />
+        </div>
+        <div class="field">
+          <label for="card">Número de tarjeta</label>
+          <input id="card" required value="4111 1111 1111 4242" />
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="exp">Vencimiento</label>
+            <input id="exp" placeholder="MM/AA" required value="12/28" />
+          </div>
+          <div class="field">
+            <label for="cvv">CVV</label>
+            <input id="cvv" required value="123" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block" id="payBtn" style="margin-top:0.5rem">Pagar</button>
+      </form>
+      <aside class="card order-summary">
+        <h4>Resumen de compra</h4>
+        <div id="orderLines"></div>
+        <div class="order-line"><span>Subtotal</span><span id="subtotal">S/ 0.00</span></div>
+        <div class="order-line"><span>Envío</span><span id="shipping">S/ 0.00</span></div>
+        <div class="order-summary__total"><span>Total</span><span id="total">S/ 0.00</span></div>
+      </aside>
+    </div>
+  </main>
+  <div id="appFooter"></div>
+
+  <div class="modal-backdrop is-open" id="reserveModal" role="dialog" aria-modal="true" aria-labelledby="reserveTitle">
+    <div class="modal">
+      <div class="modal__icon" aria-hidden="true">🔒</div>
+      <h3 id="reserveTitle" style="font-size:1.125rem;font-weight:700">Reserva temporal</h3>
+      <p id="reserveProductText" style="font-size:0.875rem;color:var(--wong-muted);margin-top:0.5rem"></p>
+      <div class="modal__timer" id="reserveTimer">10:00</div>
+      <p style="font-size:0.75rem;color:var(--wong-muted)">Si el tiempo expira, el producto vuelve al catálogo general.</p>
+      <button type="button" class="btn btn--primary btn--block" id="continuePay" style="margin-top:1rem">Continuar con el pago</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/pages/checkout.js"></script>
+</body>
+</html>

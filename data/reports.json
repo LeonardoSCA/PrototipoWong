@@ -1,0 +1,50 @@
+{
+  "periods": ["2026-01", "2026-02", "2026-03"],
+  "byPeriod": {
+    "2026-03": {
+      "store": "Wong Miraflores",
+      "kgDiscount": 186,
+      "kgDonated": 128,
+      "kgValorized": 42,
+      "kgTotalRecovered": 412,
+      "donationsCompleted": 2,
+      "organizations": ["Banco de Alimentos Perú", "Cáritas Lima"],
+      "economicRecovered": 12450.5,
+      "traceabilityCompletePct": 84,
+      "identified": 418,
+      "approved": 156,
+      "assigned": 142,
+      "delivered": 128
+    },
+    "2026-02": {
+      "store": "Wong Miraflores",
+      "kgDiscount": 168,
+      "kgDonated": 110,
+      "kgValorized": 38,
+      "kgTotalRecovered": 400,
+      "donationsCompleted": 3,
+      "organizations": ["Banco de Alimentos Perú", "Cáritas Lima"],
+      "economicRecovered": 11200,
+      "traceabilityCompletePct": 81,
+      "identified": 400,
+      "approved": 148,
+      "assigned": 130,
+      "delivered": 110
+    },
+    "2026-01": {
+      "store": "Wong Miraflores",
+      "kgDiscount": 160,
+      "kgDonated": 100,
+      "kgValorized": 30,
+      "kgTotalRecovered": 390,
+      "donationsCompleted": 2,
+      "organizations": ["Banco de Alimentos Perú"],
+      "economicRecovered": 10500,
+      "traceabilityCompletePct": 78,
+      "identified": 390,
+      "approved": 140,
+      "assigned": 125,
+      "delivered": 100
+    }
+  }
+}

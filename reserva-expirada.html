@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Reserva expirada</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <section class="status-page">
+      <div class="status-page__icon status-page__icon--warn">⏱</div>
+      <h1 style="font-size:1.5rem;font-weight:700">La reserva ha expirado</h1>
+      <p style="color:var(--wong-muted);margin:1rem 0;font-size:0.9375rem">
+        Los 10 minutos terminaron y el producto ya no está bloqueado para ti. No se realizó ningún cargo.
+      </p>
+      <a href="inicio.html" class="btn btn--primary btn--block">Volver al inicio</a>
+      <p style="font-size:0.8125rem;color:var(--wong-muted);margin-top:2rem">¿Necesitas ayuda? Centro de ayuda Wong 24/7</p>
+    </section>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module">
+    import { loadConfig } from './js/api.js';
+    import { renderClientHeader, renderClientFooter } from './js/client-header.js';
+    loadConfig().then((config) => {
+      document.getElementById('appHeader').innerHTML = renderClientHeader({ config });
+      document.getElementById('appFooter').innerHTML = renderClientFooter();
+    });
+  </script>
+</body>
+</html>

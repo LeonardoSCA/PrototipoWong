@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circular Stock · Reportes</title>
+  <link rel="stylesheet" href="css/app-admin.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar__brand"><span class="logo">Wong</span><span class="logo-sub">Circular Stock</span></div>
+      <nav class="admin-nav">
+        <p class="admin-nav__label">Operaciones</p>
+        <a href="admin.html" data-nav="panel">Panel de control</a>
+        <a href="admin-excedentes.html" data-nav="excedentes">Gestión de excedentes</a>
+        <a href="admin-donaciones.html" data-nav="donaciones">Gestión de donaciones</a>
+        <a href="admin-organizaciones.html" data-nav="organizaciones">Organizaciones aliadas</a>
+        <a href="admin-reportes.html" data-nav="reportes">Reportes de sostenibilidad</a>
+        <p class="admin-nav__label">Sesión</p>
+        <a href="inicio.html">Vista tienda</a>
+        <a href="index.html?logout=1">Cerrar sesión</a>
+      </nav>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-label="Menú">☰</button>
+        <h1>Reportes de sostenibilidad</h1>
+        <div class="admin-topbar__actions">
+          <a href="inicio.html" class="btn btn--secondary admin-store-link">Ir a la Tienda</a>
+          <div class="admin-topbar__profile"><span class="admin-avatar" id="adminAvatar">A</span><span class="admin-topbar__profile-label">Panel Admin</span></div>
+        </div>
+      </header>
+      <main class="admin-content">
+        <header class="page-intro">
+          <h2>Impacto y trazabilidad</h2>
+          <p>Datos de demostración por periodo y tienda Wong.</p>
+        </header>
+        <section class="card admin-filters">
+          <div class="field"><label for="reportPeriod">Periodo</label><select id="reportPeriod"></select></div>
+          <div class="field"><label for="reportStore">Tienda</label><select id="reportStore"></select></div>
+          <button type="button" class="btn btn--secondary" id="exportCsv">Exportar CSV</button>
+          <button type="button" class="btn btn--secondary" id="printReport">Imprimir / PDF</button>
+        </section>
+        <div id="reportGrid" class="report-grid"></div>
+        <h3 class="page-intro" style="margin:1.5rem 0 0.75rem;font-size:1rem">Visualización del periodo</h3>
+        <div class="chart-grid">
+          <section class="card chart-panel">
+            <h4>Destino de kg aprovechados</h4>
+            <div id="reportChartDestino"></div>
+          </section>
+          <section class="card chart-panel">
+            <h4>Tendencia por periodo (kg)</h4>
+            <div id="reportChartTrend"></div>
+          </section>
+          <section class="card chart-panel chart-grid__wide">
+            <h4>Trazabilidad del flujo (kg)</h4>
+            <div id="reportChartFlow"></div>
+            <p id="reportFlowOrgs" style="font-size:0.8125rem;color:var(--wong-muted);margin:0.75rem 0 0"></p>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module">
+    import { mountAdminReportesPage } from './js/pages/admin-reportes-page.js';
+    mountAdminReportesPage();
+  </script>
+</body>
+</html>

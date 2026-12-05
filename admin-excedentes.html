@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circular Stock · Gestión de excedentes</title>
+  <link rel="stylesheet" href="css/app-admin.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar__brand">
+        <span class="logo">Wong</span>
+        <span class="logo-sub">Circular Stock</span>
+      </div>
+      <nav class="admin-nav">
+        <p class="admin-nav__label">Operaciones</p>
+        <a href="admin.html" data-nav="panel">Panel de control</a>
+        <a href="admin-excedentes.html" data-nav="excedentes">Gestión de excedentes</a>
+        <a href="admin-donaciones.html" data-nav="donaciones">Gestión de donaciones</a>
+        <a href="admin-organizaciones.html" data-nav="organizaciones">Organizaciones aliadas</a>
+        <a href="admin-reportes.html" data-nav="reportes">Reportes de sostenibilidad</a>
+        <p class="admin-nav__label">Sesión</p>
+        <a href="inicio.html">Vista tienda</a>
+        <a href="index.html?logout=1">Cerrar sesión</a>
+      </nav>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-label="Menú">☰</button>
+        <h1>Gestión de excedentes</h1>
+        <div class="admin-topbar__actions">
+          <a href="inicio.html" class="btn btn--secondary admin-store-link">Ir a la Tienda</a>
+          <div class="admin-topbar__profile" id="adminTopbarProfile">
+            <span class="admin-avatar" id="adminAvatar" aria-hidden="true">A</span>
+            <span class="admin-topbar__profile-label">Panel Admin</span>
+          </div>
+        </div>
+      </header>
+      <main class="admin-content">
+        <header class="page-intro">
+          <h2>Inventario y clasificación</h2>
+          <p>Recomendación IA + decisión humana · la donación requiere validación autorizada.</p>
+        </header>
+        <section class="card" style="overflow:hidden">
+          <div class="exc-filters">
+            <input type="search" id="excSearch" placeholder="Buscar producto o SKU" aria-label="Buscar" />
+            <select id="excFilterStore" aria-label="Tienda"></select>
+            <select id="excFilterClass" aria-label="Clasificación"></select>
+          </div>
+          <div class="data-table-wrap">
+            <table class="data-table data-table--excedentes">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Categoría</th>
+                  <th>Tienda</th>
+                  <th>Marca</th>
+                  <th>Stock / Peso</th>
+                  <th>Ventas 14d</th>
+                  <th>Demanda est.</th>
+                  <th>Vencimiento</th>
+                  <th>Riesgo</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="excedentesTable"></tbody>
+            </table>
+          </div>
+          <p class="ai-legend admin-card-foot">
+            <button type="button" class="btn--ai is-recommended">Donar</button>
+            Resaltado = sugerencia automática. Clic en producto para ver explicación de la IA.
+          </p>
+        </section>
+      </main>
+    </div>
+  </div>
+  <div class="modal-backdrop admin-modal" id="excDetailModal" role="dialog" aria-modal="true">
+    <div class="admin-modal__dialog">
+      <div class="admin-card-head" style="display:flex;justify-content:space-between;align-items:center">
+        <h3>Detalle de excedente</h3>
+        <button type="button" class="btn btn--secondary btn--sm" id="excDetailClose">Cerrar</button>
+      </div>
+      <div id="excDetailBody"></div>
+    </div>
+  </div>
+  <script type="module">
+    import { mountAdminExcedentesPage } from './js/pages/admin-excedentes-page.js';
+    mountAdminExcedentesPage();
+  </script>
+</body>
+</html>

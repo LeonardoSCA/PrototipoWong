@@ -1,0 +1,506 @@
+.admin-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-end;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.admin-filters .field {
+  margin: 0;
+  min-width: 140px;
+}
+
+.admin-filters select {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--wong-border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.demo-disclaimer {
+  font-size: 0.75rem;
+  color: var(--wong-muted);
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: var(--wong-radius);
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.kpi-grid--extended {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .kpi-grid--extended {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .kpi-grid--extended {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.kpi-card__unit {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--wong-muted);
+  margin-left: 0.25rem;
+}
+
+.chart-grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .chart-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chart-grid__wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.chart-panel {
+  padding: 1.15rem 1.25rem;
+}
+
+.chart-panel h3 {
+  font-size: 0.9375rem;
+  margin: 0 0 1rem;
+}
+
+.chart-donut {
+  width: 120px;
+  height: 120px;
+  display: block;
+  margin: 0 auto 0.75rem;
+}
+
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.8125rem;
+}
+
+.chart-legend--inline {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.chart-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.chart-legend__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.chart-bars {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  height: 160px;
+}
+
+.chart-bars__col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  height: 100%;
+}
+
+.chart-bars__label {
+  font-size: 0.625rem;
+  color: var(--wong-muted);
+}
+
+.chart-bars__stack {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.chart-bars__bar {
+  flex: 1;
+  min-height: 4px;
+  border-radius: 3px 3px 0 0;
+}
+
+.chart-hbar {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.8125rem;
+}
+
+.chart-hbar__track {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.chart-hbar__fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.chart-line {
+  width: 100%;
+  max-width: 360px;
+}
+
+.status-badge {
+  display: inline-flex;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.status-badge--neutral { background: #f1f5f9; color: #475569; }
+.status-badge--discount { background: var(--wong-red-soft); color: var(--wong-red); }
+.status-badge--donation { background: var(--wong-green-soft); color: var(--wong-green-deep); }
+.status-badge--donation-ok { background: #d1fae5; color: #047857; }
+.status-badge--organic { background: var(--wong-orange-soft); color: var(--wong-orange); }
+
+.risk-badge {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+}
+
+.risk-badge--risk-high { background: #fef2f2; color: #dc2626; }
+.risk-badge--risk-med { background: #fff7ed; color: #ea580c; }
+.risk-badge--risk-low { background: #ecfdf5; color: #059669; }
+
+.exc-thumb {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 0.5rem;
+}
+
+.exc-row-btn {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+}
+
+.exc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.exc-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.exc-filters input,
+.exc-filters select {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--wong-border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.modal-backdrop.admin-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(15, 23, 42, 0.45);
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-backdrop.admin-modal.is-open {
+  display: flex;
+}
+
+.admin-modal__dialog {
+  background: #fff;
+  border-radius: var(--wong-radius-lg);
+  max-width: 720px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--wong-shadow-lg);
+}
+
+.exc-detail {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .exc-detail {
+    grid-template-columns: 160px 1fr;
+  }
+}
+
+.exc-detail__media img {
+  width: 100%;
+  border-radius: var(--wong-radius);
+  object-fit: cover;
+}
+
+.exc-detail__dl {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.8125rem;
+  margin: 0.75rem 0;
+}
+
+.exc-detail__dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  padding: 0.35rem 0;
+}
+
+.exc-detail__dl dt {
+  color: var(--wong-muted);
+}
+
+.ai-explainer {
+  padding: 0.85rem;
+  background: #f8fafc;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.ai-explainer__tag {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--wong-muted);
+  margin-bottom: 0.35rem;
+}
+
+.demo-tag {
+  font-size: 0.6875rem;
+  color: var(--wong-muted);
+  font-style: italic;
+  margin-top: 0.75rem;
+}
+
+.org-card:not(.org-card--rich) {
+  padding: 1.35rem;
+}
+
+.org-card__logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: var(--wong-admin-sidebar);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.org-card__type {
+  font-size: 0.75rem;
+  color: var(--wong-muted);
+  margin-bottom: 0.5rem;
+}
+
+.org-card__desc {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  margin-bottom: 0.75rem;
+}
+
+.org-card__dl {
+  font-size: 0.8125rem;
+}
+
+.org-card__dl div {
+  margin-bottom: 0.35rem;
+}
+
+.org-card__dl dt {
+  font-weight: 600;
+}
+
+.org-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .org-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.report-stat {
+  padding: 1rem;
+  text-align: center;
+}
+
+.report-stat__label {
+  font-size: 0.75rem;
+  color: var(--wong-muted);
+  margin-bottom: 0.35rem;
+}
+
+.report-stat__value {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.report-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .report-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--wong-red);
+  font-weight: 600;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+}
+
+.admin-card-head__sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--wong-muted);
+}
+
+.admin-donation-form-card {
+  padding: 0 0 1.25rem;
+  overflow: hidden;
+}
+
+.admin-donation-form {
+  padding: 0 1.25rem 0.25rem;
+}
+
+.admin-form-section {
+  border: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+}
+
+.admin-form-section legend {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--wong-admin-sidebar);
+  margin-bottom: 0.65rem;
+  padding: 0;
+}
+
+.admin-form-grid {
+  display: grid;
+  gap: 0.85rem 1rem;
+}
+
+.admin-form-grid--2 {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .admin-form-grid--2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.admin-donation-form .field label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--wong-ink);
+}
+
+.admin-donation-form input,
+.admin-donation-form select,
+.admin-donation-form textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--wong-border);
+  border-radius: 8px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.admin-donation-form textarea {
+  resize: vertical;
+  min-height: 4.5rem;
+}
+
+.admin-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: flex-end;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--wong-border);
+}
+
+.org-card__link {
+  display: inline-block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem;
+}

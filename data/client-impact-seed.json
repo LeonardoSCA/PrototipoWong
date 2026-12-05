@@ -1,0 +1,85 @@
+{
+  "lastOrder": {
+    "id": "W-28471936",
+    "total": 54.2,
+    "at": "2026-03-07T18:45:00.000Z",
+    "items": [
+      { "id": "yogur-natural", "name": "Yogur natural", "qty": 2, "price": 7.9, "conscious": true, "originalPrice": 9.9, "donationEligible": true },
+      { "id": "ensalada-mix", "name": "Ensalada mix lista", "qty": 1, "price": 11.5, "conscious": true, "originalPrice": 14.5, "donationEligible": true }
+    ]
+  },
+  "orders": [
+    {
+      "orderId": "W-28471936",
+      "at": "2026-03-07T18:45:00.000Z",
+      "total": 54.2,
+      "consciousCount": 3,
+      "savings": 5.0,
+      "donationEligibleCount": 3,
+      "estimatedKgAvoided": 0.8,
+      "donationOptIn": true,
+      "isDemo": true,
+      "lines": [
+        { "name": "Yogur natural", "qty": 2, "savings": 4.0 },
+        { "name": "Ensalada mix lista", "qty": 1, "savings": 1.0 }
+      ]
+    },
+    {
+      "orderId": "W-27150822",
+      "at": "2026-02-28T12:10:00.000Z",
+      "total": 89.6,
+      "consciousCount": 4,
+      "savings": 14.8,
+      "donationEligibleCount": 2,
+      "estimatedKgAvoided": 1.2,
+      "donationOptIn": true,
+      "isDemo": true,
+      "lines": [
+        { "name": "Pan integral", "qty": 2, "savings": 3.6 },
+        { "name": "Leche entera", "qty": 1, "savings": 2.2 },
+        { "name": "Yogur natural", "qty": 1, "savings": 2.0 }
+      ]
+    },
+    {
+      "orderId": "W-26019441",
+      "at": "2026-02-19T09:32:00.000Z",
+      "total": 42.3,
+      "consciousCount": 2,
+      "savings": 8.4,
+      "donationEligibleCount": 1,
+      "estimatedKgAvoided": 0.5,
+      "donationOptIn": false,
+      "isDemo": true,
+      "lines": [
+        { "name": "Sándwich de jamón", "qty": 2, "savings": 5.4 },
+        { "name": "Jugo de naranja", "qty": 1, "savings": 3.0 }
+      ]
+    },
+    {
+      "orderId": "W-24882017",
+      "at": "2026-02-08T17:55:00.000Z",
+      "total": 126.4,
+      "consciousCount": 5,
+      "savings": 20.5,
+      "donationEligibleCount": 3,
+      "estimatedKgAvoided": 1.6,
+      "donationOptIn": true,
+      "isDemo": true,
+      "lines": [
+        { "name": "Atún en lata", "qty": 3, "savings": 6.0 },
+        { "name": "Aceite de oliva extra virgen", "qty": 1, "savings": 8.0 },
+        { "name": "Ensalada mix lista", "qty": 1, "savings": 6.5 }
+      ]
+    }
+  ],
+  "adminStoreView": {
+    "title": "Vista coordinación (administrador)",
+    "subtitle": "",
+    "kpis": [
+      { "label": "Kg donados confirmados (mes)", "value": "128" },
+      { "label": "Lotes en tránsito", "value": "4" },
+      { "label": "Tiendas con Circular Stock", "value": "12" },
+      { "label": "% destino trazado", "value": "84" }
+    ]
+  }
+}

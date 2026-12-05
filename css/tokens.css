@@ -1,0 +1,34 @@
+:root {
+  --wong-red: #d52b1e;
+  --wong-red-hover: #b81f14;
+  --wong-red-soft: #fdf2f2;
+  --wong-pink-bar: #f9e8ec;
+  --wong-ink: #111827;
+  --wong-muted: #6b7280;
+  --wong-muted-soft: #9ca3af;
+  --wong-border: #e5e7eb;
+  --wong-surface: #ffffff;
+  --wong-bg: #f4f5f7;
+  --wong-admin-sidebar: #0f172a;
+  --wong-admin-sidebar-alt: #1e293b;
+  --wong-admin-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --wong-green: #059669;
+  --wong-green-soft: #ecfdf5;
+  --wong-green-deep: #047857;
+  --wong-orange: #ea580c;
+  --wong-orange-soft: #fff7ed;
+  --wong-amber: #d97706;
+  --wong-amber-soft: #fffbeb;
+  --wong-radius: 12px;
+  --wong-radius-lg: 16px;
+  --wong-radius-xl: 20px;
+  --wong-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --wong-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+  --wong-shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+  --wong-shadow-hover: 0 14px 40px rgba(15, 23, 42, 0.14);
+  --font: "Inter", "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "DM Sans", "Inter", system-ui, sans-serif;
+  --space-section: 2rem;
+  --space-card: 1.25rem;
+  --max-w: 1240px;
+}

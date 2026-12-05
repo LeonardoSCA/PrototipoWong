@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circular Stock · Donaciones</title>
+  <link rel="stylesheet" href="css/app-admin.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar__brand"><span class="logo">Wong</span><span class="logo-sub">Circular Stock</span></div>
+      <nav class="admin-nav">
+        <p class="admin-nav__label">Operaciones</p>
+        <a href="admin.html" data-nav="panel">Panel de control</a>
+        <a href="admin-excedentes.html" data-nav="excedentes">Gestión de excedentes</a>
+        <a href="admin-donaciones.html" data-nav="donaciones">Gestión de donaciones</a>
+        <a href="admin-organizaciones.html" data-nav="organizaciones">Organizaciones aliadas</a>
+        <a href="admin-reportes.html" data-nav="reportes">Reportes de sostenibilidad</a>
+        <p class="admin-nav__label">Sesión</p>
+        <a href="inicio.html">Vista tienda</a>
+        <a href="index.html?logout=1">Cerrar sesión</a>
+      </nav>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-label="Menú">☰</button>
+        <h1>Gestión de donaciones</h1>
+        <div class="admin-topbar__actions">
+          <a href="inicio.html" class="btn btn--secondary admin-store-link">Ir a la Tienda</a>
+          <div class="admin-topbar__profile"><span class="admin-avatar" id="adminAvatar">A</span><span class="admin-topbar__profile-label">Panel Admin</span></div>
+        </div>
+      </header>
+      <main class="admin-content">
+        <header class="page-intro">
+          <h2>Trazabilidad de donaciones</h2>
+          <p>Coordinación manual con organizaciones aliadas · prototipo MVP.</p>
+        </header>
+        <div class="chart-grid" style="margin-bottom:1.25rem">
+          <section class="card chart-panel">
+            <h3>Estado de lotes</h3>
+            <div id="donationChartStatus"></div>
+          </section>
+          <section class="card chart-panel">
+            <h3>Peso por organización</h3>
+            <div id="donationChartOrgs"></div>
+          </section>
+          <section class="card chart-panel chart-grid__wide">
+            <h3>Flujo de trazabilidad (demo)</h3>
+            <div id="donationChartFlow"></div>
+          </section>
+        </div>
+        <section class="card" style="overflow:hidden;margin-bottom:1.25rem">
+          <div class="admin-card-head"><h3>Registros</h3></div>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead><tr><th>ID</th><th>Estado</th><th>Organización</th><th>Tienda</th><th>Peso</th><th>Recepción</th></tr></thead>
+              <tbody id="donationsTable"></tbody>
+            </table>
+          </div>
+        </section>
+        <section id="donationDetail" class="card" hidden></section>
+        <section class="card admin-donation-form-card">
+          <header class="admin-card-head">
+            <h3>Nuevo registro de donación</h3>
+            <p class="admin-card-head__sub">Datos del lote a coordinar con la organización aliada (validación humana requerida).</p>
+          </header>
+          <form id="donationForm" class="admin-donation-form">
+            <fieldset class="admin-form-section">
+              <legend>1 · Destino</legend>
+              <div class="admin-form-grid admin-form-grid--2">
+                <div class="field">
+                  <label for="newDonationOrg">Organización aliada</label>
+                  <select id="newDonationOrg" required></select>
+                </div>
+                <div class="field">
+                  <label for="newDonationStore">Tienda origen</label>
+                  <select id="newDonationStore" required>
+                    <option>Wong Miraflores</option>
+                    <option>Wong San Isidro</option>
+                    <option>Wong Surco</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="admin-form-section">
+              <legend>2 · Producto y cantidades</legend>
+              <div class="field">
+                <label for="newDonationProduct">Descripción del lote</label>
+                <input id="newDonationProduct" required placeholder="Ej. Yogur natural · lote refrigerado" />
+              </div>
+              <div class="admin-form-grid admin-form-grid--2">
+                <div class="field">
+                  <label for="newDonationQty">Unidades</label>
+                  <input type="number" id="newDonationQty" min="1" required value="10" />
+                </div>
+                <div class="field">
+                  <label for="newDonationWeight">Peso total (kg)</label>
+                  <input type="number" step="0.1" id="newDonationWeight" min="0.1" required value="5" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="newDonationExpiry">Fecha de vencimiento del lote</label>
+                <input type="date" id="newDonationExpiry" required />
+              </div>
+            </fieldset>
+            <fieldset class="admin-form-section">
+              <legend>3 · Logística y calidad</legend>
+              <div class="admin-form-grid admin-form-grid--2">
+                <div class="field">
+                  <label for="newDonationPickup">Recojo programado (opcional)</label>
+                  <input type="datetime-local" id="newDonationPickup" />
+                </div>
+                <div class="field">
+                  <label for="newDonationResp">Responsable Wong</label>
+                  <input id="newDonationResp" placeholder="Nombre · área operaciones" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="newDonationNotes">Observaciones de calidad / cadena de frío</label>
+                <textarea id="newDonationNotes" rows="3" placeholder="Temperatura registrada, embalaje, inspección visual…"></textarea>
+              </div>
+            </fieldset>
+            <div class="admin-form-actions">
+              <button type="reset" class="btn btn--secondary">Limpiar formulario</button>
+              <button type="submit" class="btn btn--primary">Registrar donación</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script type="module">
+    import { mountAdminDonacionesPage } from './js/pages/admin-donaciones-page.js';
+    mountAdminDonacionesPage();
+  </script>
+</body>
+</html>

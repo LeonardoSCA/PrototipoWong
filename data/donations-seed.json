@@ -1,0 +1,57 @@
+{
+  "statusLabels": {
+    "candidato": "Candidato identificado",
+    "inspeccion": "Pendiente de inspección",
+    "aprobado": "Aprobado para donación",
+    "asignado": "Asignado a organización",
+    "recojo": "Recojo programado",
+    "entregado": "Entregado",
+    "recepcion": "Recepción confirmada",
+    "cerrado": "Cerrado"
+  },
+  "organizations": ["bap", "caritas"],
+  "donations": [
+    {
+      "id": "DON-WNG-2026-001",
+      "status": "recepcion",
+      "organizationId": "bap",
+      "organizationName": "Banco de Alimentos Perú",
+      "store": "Wong Miraflores",
+      "items": [{ "name": "Yogur natural", "qty": 30, "weightKg": 5.4, "expiry": "2026-03-12" }],
+      "totalWeightKg": 5.4,
+      "pickupDate": "2026-03-09T10:00:00",
+      "responsible": "María R. · Logística Wong",
+      "qualityNotes": "Cadena de frío verificada. Lote apto CH.",
+      "receiptConfirmed": true,
+      "history": [{ "at": "2026-03-08", "action": "Aprobado por supervisor tienda" }]
+    },
+    {
+      "id": "DON-WNG-2026-002",
+      "status": "recojo",
+      "organizationId": "caritas",
+      "organizationName": "Cáritas Lima",
+      "store": "Wong Miraflores",
+      "items": [{ "name": "Pan integral", "qty": 20, "weightKg": 10, "expiry": "2026-03-11" }],
+      "totalWeightKg": 10,
+      "pickupDate": "2026-03-11T07:30:00",
+      "responsible": "Carlos V.",
+      "qualityNotes": "Pendiente constancia de recepción.",
+      "receiptConfirmed": false,
+      "history": [{ "at": "2026-03-10", "action": "Recojo programado" }]
+    },
+    {
+      "id": "DON-WNG-2026-003",
+      "status": "inspeccion",
+      "organizationId": "bap",
+      "organizationName": "Banco de Alimentos Perú",
+      "store": "Wong San Isidro",
+      "items": [{ "name": "Ensalada mix lista", "qty": 8, "weightKg": 2, "expiry": "2026-03-10" }],
+      "totalWeightKg": 2,
+      "pickupDate": null,
+      "responsible": "",
+      "qualityNotes": "Requiere inspección de responsable autorizado.",
+      "receiptConfirmed": false,
+      "history": [{ "at": "2026-03-10", "action": "Candidato identificado por IA" }]
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+.chart-panel {
+  padding: 1.15rem 1.25rem;
+}
+
+.chart-panel h3,
+.chart-panel h4 {
+  font-size: 0.9375rem;
+  margin: 0 0 1rem;
+}
+
+.chart-donut-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.chart-donut-css {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  position: relative;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
+}
+
+.chart-donut-css::after {
+  content: "";
+  position: absolute;
+  inset: 26%;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.06);
+}
+
+.chart-donut-css__center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  font-size: 0.6875rem;
+  color: var(--wong-muted);
+  text-align: center;
+  line-height: 1.2;
+  padding: 2rem;
+}
+
+.chart-donut-css__center strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--wong-ink);
+}
+
+.chart-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  flex: 1;
+  min-width: 160px;
+}
+
+.chart-legend--inline {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.chart-legend__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.chart-legend__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.chart-legend__item strong {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.chart-multi-line {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chart-multi-line__grid {
+  stroke: #e2e8f0;
+  stroke-width: 1;
+}
+
+.chart-bars-grouped {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-end;
+  height: 200px;
+  padding-top: 0.5rem;
+}
+
+.chart-bars-grouped__col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  gap: 0.35rem;
+}
+
+.chart-bars-grouped__label {
+  font-size: 0.625rem;
+  color: var(--wong-muted);
+  text-align: center;
+}
+
+.chart-bars-grouped__cluster {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+}
+
+.chart-bars-grouped__bar {
+  width: 22%;
+  max-width: 14px;
+  min-height: 4px;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+}
+
+.chart-hbar {
+  display: grid;
+  grid-template-columns: minmax(100px, 1.1fr) minmax(120px, 2fr) auto;
+  gap: 0.65rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem;
+}
+
+.chart-hbar__label {
+  line-height: 1.3;
+}
+
+.chart-hbar__track {
+  height: 14px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  min-width: 80px;
+}
+
+.chart-hbar__fill {
+  height: 100%;
+  border-radius: 999px;
+  min-width: 2px;
+}
+
+.chart-hbar__val {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.chart-line {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.chart-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: stretch;
+  margin: 0.5rem 0 1rem;
+}
+
+.chart-flow__step {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.75rem 0.85rem;
+  background: #f8fafc;
+  border: 1px solid var(--wong-border);
+  border-radius: var(--wong-radius);
+  position: relative;
+}
+
+.chart-flow__step::after {
+  content: "→";
+  position: absolute;
+  right: -0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--wong-muted);
+  font-size: 0.875rem;
+  z-index: 1;
+}
+
+.chart-flow__step:last-child::after {
+  display: none;
+}
+
+.chart-flow__label {
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--wong-muted);
+  margin: 0 0 0.25rem;
+}
+
+.chart-flow__value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.chart-grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .chart-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .chart-grid__wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.impact-charts {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .impact-charts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.impact-chart-card {
+  padding: 1rem 1.15rem;
+}
+
+.org-card__media,
+.ally-card__media {
+  width: 100%;
+  height: 168px;
+  border-radius: var(--wong-radius-lg);
+  overflow: hidden;
+  margin-bottom: 0.85rem;
+  background: #f1f5f9;
+}
+
+.org-card__media img,
+.ally-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.org-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .org-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.org-card.org-card--rich {
+  padding: 0 !important;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.org-card--rich .org-card__media {
+  margin-bottom: 0;
+  height: 168px;
+  border-radius: 0;
+}
+
+.org-card--rich .org-card__header,
+.org-card--rich .org-card__desc,
+.org-card--rich .org-card__link,
+.org-card--rich .org-card__section,
+.org-card--rich .org-card__facts {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.org-card--rich .org-card__header {
+  padding-top: 1rem;
+  display: block;
+  margin: 0;
+}
+
+.org-card--rich .org-card__facts {
+  padding-bottom: 1.25rem;
+}
+
+.org-card__header {
+  display: block;
+  margin: 0;
+}
+
+.org-card__eyebrow {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--wong-muted);
+  margin: 0 0 0.35rem;
+}
+
+.org-card__title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.org-card--rich .org-card__desc {
+  margin: 0 0 0.75rem;
+  padding-bottom: 0;
+}
+
+.org-card__section {
+  margin: 0.75rem 0 1rem;
+}
+
+.org-card__section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--wong-muted);
+  margin: 0 0 0.5rem;
+}
+
+.org-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+}
+
+.org-chip {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: #f0fdf4;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+  color: var(--wong-green-deep);
+}
+
+.org-card__facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55rem 1rem;
+  margin: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--wong-border);
+}
+
+@media (min-width: 520px) {
+  .org-card__facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.org-card__facts div {
+  margin: 0;
+}
+
+.org-card__facts dt {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--wong-muted);
+  margin-bottom: 0.15rem;
+}
+
+.org-card__facts dd {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.org-card--rich .org-card__link {
+  margin: 0 1.25rem 0.75rem;
+  width: fit-content;
+  text-decoration: none;
+}
+
+.ally-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+.ally-card__body {
+  padding: 1rem 1.15rem 1.15rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ally-card__facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.75rem 0 1rem;
+  padding: 0.75rem 0 0;
+  border-top: 1px solid var(--wong-border);
+}
+
+.ally-card__facts dt {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--wong-muted);
+}
+
+.ally-card__facts dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.ally-card__website {
+  margin-top: auto;
+  width: fit-content;
+  text-decoration: none !important;
+}
+
+.org-card__logo--fallback,
+.ally-card__logo--fallback {
+  display: none;
+}

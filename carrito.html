@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Carrito</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main page-main--narrow">
+    <header class="page-intro-block">
+      <h1>Mi carrito</h1>
+      <p id="cartSubtitle">Revisa tus productos antes de pagar.</p>
+    </header>
+    <div id="reserveTrustSlot"></div>
+    <section class="card cart-donation-panel" id="cartDonationPanel" hidden>
+      <div class="cart-donation-panel__head">
+        <span class="cart-donation-panel__icon" id="donationPanelIcon"></span>
+        <div>
+          <h2 class="cart-donation-panel__title">Programa Circular Stock · Donación</h2>
+          <p class="cart-donation-panel__lead">Si activas la donación, los productos elegibles de tu compra que no se consuman a tiempo pueden redirigirse a comedores solidarios en lugar de desperdiciarse.</p>
+        </div>
+      </div>
+      <label class="donation-toggle">
+        <input type="checkbox" id="donationOptIn" />
+        <span>Autorizar donación de excedentes elegibles de mi compra</span>
+      </label>
+      <button type="button" class="btn btn--secondary btn--sm" id="donationLearnBtn">Ver para qué sirve</button>
+      <div class="cart-donation-explain" id="cartDonationExplain" hidden>
+        <p>Wong y Cencosud Circular Stock priorizan la venta con descuento o redistribución entre tiendas. La donación es el destino final cuando el producto está por vencer y sigue siendo apto para consumo humano. Tu activación no cobra extra: solo indica que aceptas que esos ítems entren al circuito solidario.</p>
+      </div>
+      <div class="cart-donation-detail" id="cartDonationDetail" hidden>
+        <p class="cart-donation-detail__label">Ítems elegibles en tu carrito:</p>
+        <ul class="cart-donation-list" id="cartDonationList"></ul>
+        <a href="proposito.html#donacion" class="cart-donation-detail__link">Ver catálogo de elegibles donación</a>
+      </div>
+    </section>
+    <section class="card cart-panel" id="cartPanel">
+      <div id="cartLines"></div>
+      <div id="cartEmpty" class="cart-empty" hidden>
+        <p class="cart-empty__title">Tu carrito está vacío</p>
+        <p class="cart-empty__text">Explora categorías y agrega productos. Aquí verás el resumen de tu compra.</p>
+        <a href="categorias.html" class="btn btn--primary">Ir a categorías</a>
+      </div>
+      <footer class="cart-panel__foot" id="cartFoot" hidden>
+        <div class="order-line"><span>Subtotal</span><span id="cartSubtotal">S/ 0.00</span></div>
+        <a href="checkout.html" class="btn btn--primary btn--block">Continuar al pago</a>
+      </footer>
+    </section>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/carrito.js"></script>
+</body>
+</html>

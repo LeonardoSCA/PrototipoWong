@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Detalle de producto</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <nav class="breadcrumb" id="breadcrumb"><a href="categorias.html">&lt; Volver a categorías</a></nav>
+    <div class="product-detail">
+      <div class="product-detail__gallery" id="pGallery"></div>
+      <div>
+        <p class="product-detail__brand" id="pBrand"></p>
+        <h1 class="product-detail__title" id="pTitle"></h1>
+        <p class="product-detail__meta" id="pMeta"></p>
+        <p class="product-detail__price" id="pPrice"></p>
+        <p class="product-detail__price-sub" id="pPriceSub"></p>
+        <span class="badge badge--purpose" id="purposeSeal" hidden></span>
+        <span class="badge badge--red" id="donationBadge" hidden style="margin-left:0.5rem">Donación</span>
+        <p class="alert-box" id="lowStockBox" hidden style="margin:1rem 0">
+          <strong>Pocas unidades disponibles</strong>
+          Quedan menos de 15 unidades. Consultar disponibilidad en tienda.
+        </p>
+        <div class="product-detail__actions">
+          <div class="qty">
+            <button type="button" id="qtyMinus">−</button>
+            <input type="text" id="qtyInput" value="1" readonly aria-label="Cantidad" />
+            <button type="button" id="qtyPlus">+</button>
+          </div>
+          <button type="button" class="btn btn--primary" id="addCartBtn" style="flex:1;min-width:200px">Agregar al carrito</button>
+        </div>
+        <button type="button" class="btn btn--secondary" id="storeBtn" style="margin-bottom:1rem">Consultar en tienda</button>
+        <p class="product-detail__note">Al pasar al pago, reservamos tu producto durante 10 minutos.</p>
+        <h2 style="font-size:1rem;font-weight:700;margin:1.5rem 0 0.5rem">Un esencial para tu mesa</h2>
+        <p style="font-size:0.875rem;color:var(--wong-muted)" id="pDesc"></p>
+      </div>
+    </div>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/producto.js"></script>
+</body>
+</html>

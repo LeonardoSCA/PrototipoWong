@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wong · Categorías</title>
+  <link rel="stylesheet" href="css/app-client.css" />
+</head>
+<body class="client-shell">
+  <div id="appHeader"></div>
+  <main class="page-main">
+    <header class="page-intro-block">
+      <h1>Categorías</h1>
+      <p>Filtra por tipo de producto y encuentra lo que necesitas para tu despensa.</p>
+    </header>
+    <div class="category-chips" id="categoryChips"></div>
+    <div class="section-head">
+      <h2>Productos</h2>
+      <span class="section-head__meta" id="productCount"></span>
+    </div>
+    <div id="productGrid" class="product-grid"></div>
+    <nav class="catalog-pagination" id="catalogPagination" aria-label="Paginación de productos" hidden></nav>
+    <p id="emptySearch" hidden class="empty-state">No hay productos que coincidan con tu búsqueda o categoría.</p>
+    <p class="catalog-legend"><span class="donation-mark__icon donation-mark__icon--inline" id="catalogLegendIcon"></span> Ícono de regalo: elegible para donación si no se vende a tiempo</p>
+  </main>
+  <div id="appFooter"></div>
+  <script type="module" src="js/pages/categorias.js"></script>
+</body>
+</html>
